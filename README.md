@@ -4,7 +4,7 @@
 
 ## About me:
 - Undergrad at the University of Maryland, College Park studying Computer Science + Business
-- Interests: Applied AI, Infrastructure, Distributed Systems, Data Science/Engineering
+- Interests: Applied AI, Infrastructure, Distributed Systems
 
 ## Experiences:
 - Incoming: SysDe Co-Op @ GE Aerospace
