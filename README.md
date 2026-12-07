@@ -1,6 +1,6 @@
 ## Hi there 👋
-- 👯 I’m looking to collaborate on **projects (or anything really)**
-- 📫 How to reach me: **bryce15buma@gmail.com**
+- I’m looking to collaborate on **projects**
+- How to reach me: **bryce15buma@gmail.com**
 
 ## About me:
 - Undergrad at the University of Maryland, College Park studying Computer Science + Business
