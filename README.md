@@ -3,8 +3,7 @@
 - How to reach me: **bryce15buma@gmail.com**
 
 ## About me:
-- Undergrad at the University of Maryland, College Park studying Computer Science + Business
-- Interests: Applied AI, Infrastructure, Distributed Systems
+- small kid from Bamenda, Cameroon
 
 ## Experiences:
 - Current: Applied AI Engineer @ Cambrient AI
