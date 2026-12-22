@@ -1,4 +1,4 @@
-## Hi there 
+## hi
 - I’m looking to collaborate on **projects**
 - How to reach me: **bryce15buma@gmail.com**
 
