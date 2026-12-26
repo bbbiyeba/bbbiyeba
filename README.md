@@ -1,14 +1,12 @@
-## hi
+## Building Cambrient AI :)
+
+- CS + Business @ UMD | prev @ Amazon, Capital One, Lockheed Martin, Paragon One
+- small kid from Bamenda, Cameroon
+  
 - I’m looking to collaborate on **projects**
 - How to reach me: **bryce15buma@gmail.com**
 
-## About me:
-- small kid from Bamenda, Cameroon
-
-## Experiences:
-- Current: Applied AI Engineer @ Cambrient AI
 - Incoming: SysDe Co-Op @ GE Aerospace
-- Previously: Amazon, Capital One, Lockheed Martin, Handshake AI, Paragon One
 
 ## Current:
 - bed rotting (unfortunately)
