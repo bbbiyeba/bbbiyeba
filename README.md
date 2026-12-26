@@ -1,6 +1,8 @@
 ## Applied AI Engineer @ [Cambrient AI](https://www.cambrient.ai/)
 
-CS + Business @ UMD | prev @ Amazon, Capital One, GE Aerospace, Lockheed Martin, Paragon One
+Incoming Co-op @ GE Aerospace
+
+CS + Business @ UMD | prev @ Amazon, Capital One, Lockheed Martin, Paragon One
 
 Small kid from Bamenda, Cameroon 🇨🇲
 
