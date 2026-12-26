@@ -1,4 +1,4 @@
-Applied AI Engineer building email security at [Cambrient AI](https://www.cambrient.ai/)
+## Applied AI Engineer @ [Cambrient AI](https://www.cambrient.ai/)
 
 CS + Business @ UMD | prev @ Amazon, Capital One, GE Aerospace, Lockheed Martin, Paragon One
 
