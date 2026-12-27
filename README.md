@@ -2,7 +2,7 @@
 
 Incoming Co-op @ GE Aerospace
 
-CS + Business @ UMD | prev @ Amazon, Capital One, Lockheed Martin, Paragon One
+CS + Business @ UMD | prev @ Amazon, Capital One, Paragon One
 
 Small kid from Bamenda, Cameroon 🇨🇲
 
