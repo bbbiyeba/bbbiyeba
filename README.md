@@ -1,4 +1,4 @@
-## Applied AI Engineer @ [Cambrient AI](https://www.cambrient.ai/)
+## Developer
 
 Incoming Co-op @ GE Aerospace
 
